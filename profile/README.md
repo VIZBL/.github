@@ -1,6 +1,6 @@
 # Vizbl
 
-**Product visualization for e-commerce.** Vizbl lets shoppers see products in their own space and on their own photos, using 3D, AR and AI. Merchants add it to a store with a widget, an SDK or an API.
+**Try-on widgets for online stores.** Shoppers see rugs, flooring and wall art in their own room photo, or try a product on their own photo with AI. Developers and studios add it to a store or app with a widget, an SDK, an API or the Vizbl MCP server.
 
 [Website](https://vizbl.com) · [Developer docs](https://developer.vizbl.com) · [Help center](https://vizbl.com/helpcenter) · [Discord](https://discord.gg/vz3T4vBr89) · [info@vizbl.com](mailto:info@vizbl.com)
 
@@ -8,13 +8,13 @@
 
 | Product | What it does |
 | --- | --- |
-| Core AR & 3D | 3D viewer and AR placement for any product |
 | Rugs | Shows a rug in a room photo or on the shopper's floor |
 | Flooring | Previews flooring in a room |
 | Wall Art | Places posters and art on a wall |
 | AI Photo Try-On | Tries a product on the shopper's own photo |
 | AutoFit AI | Wheel try-on for car dealers |
 | Showroom AR | iPad catalog for showroom and field sales teams |
+| Core AR & 3D | 3D viewer and AR placement for any product |
 
 ## For developers
 
