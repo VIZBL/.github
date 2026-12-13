@@ -1,6 +1,6 @@
 # Vizbl
 
-**AI visual shopping for online stores.** One interactive widget combines an AI Shopping Assistant, a Room Viewer, AI Virtual Try-On and built-in shopping, so customers can discover, visualize, match and buy products without leaving the store. Developers and studios add it to a store or app with a widget, an SDK, an API or the Vizbl MCP server.
+**Room Visualizer & Virtual Try-On for online stores.** AI-powered: assistant, room view, try-on and cart in one widget. It combines an AI Shopping Assistant, a Room Viewer, AI Virtual Try-On and built-in shopping, so customers can discover, visualize, match and buy products without leaving the store. Developers and studios add it to a store or app with a widget, an SDK, an API or the Vizbl MCP server.
 
 [Website](https://vizbl.com) · [Developer docs](https://developer.vizbl.com) · [Help center](https://vizbl.com/helpcenter) · [Discord](https://discord.gg/vz3T4vBr89) · [info@vizbl.com](mailto:info@vizbl.com)
 
