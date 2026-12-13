@@ -1,20 +1,19 @@
 # Vizbl
 
-**Try-on widgets for online stores.** Shoppers see rugs, flooring and wall art in their own room photo, or try a product on their own photo with AI. Developers and studios add it to a store or app with a widget, an SDK, an API or the Vizbl MCP server.
+**AI visual shopping for online stores.** One interactive widget combines an AI Shopping Assistant, a Room Viewer, AI Virtual Try-On and built-in shopping, so customers can discover, visualize, match and buy products without leaving the store. Developers and studios add it to a store or app with a widget, an SDK, an API or the Vizbl MCP server.
 
 [Website](https://vizbl.com) · [Developer docs](https://developer.vizbl.com) · [Help center](https://vizbl.com/helpcenter) · [Discord](https://discord.gg/vz3T4vBr89) · [info@vizbl.com](mailto:info@vizbl.com)
 
-## Products
+## What the widget does
 
-| Product | What it does |
+| Part | What it does |
 | --- | --- |
-| Rugs | Shows a rug in a room photo or on the shopper's floor |
-| Flooring | Previews flooring in a room |
-| Wall Art | Places posters and art on a wall |
-| AI Photo Try-On | Tries a product on the shopper's own photo |
-| AutoFit AI | Wheel try-on for car dealers |
-| Showroom AR | iPad catalog for showroom and field sales teams |
-| Core AR & 3D | 3D viewer and AR placement for any product |
+| AI Shopping Assistant | Recommends products by the shopper's space, style, colors, dimensions, preferences and budget |
+| Room Viewer | Shows rugs, carpets, flooring, tiles, wallpaper, furniture, lighting, wall art and décor in the shopper's own room |
+| AI Virtual Try-On | Puts clothing, eyewear, jewelry and accessories on the shopper's own photo |
+| Interactive Shopping | Browse the catalog, combine and compare products, switch variants and add to cart; 3D and AR for supported products |
+
+The catalog syncs automatically and the widget follows your brand. Works with Shopify, WooCommerce, BigCommerce or any website. No coding needed, free to install, usage-based pricing.
 
 ## For developers
 
